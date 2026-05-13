@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Async Flash Cards</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #666666;
+      --line: #111111;
+      --panel: #f5f5f5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "Georgia", "Times New Roman", serif;
+      display: flex;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .app {
+      width: min(960px, 100%);
+      display: grid;
+      gap: 20px;
+    }
+
+    .hero,
+    .panel,
+    .card,
+    .controls,
+    .footer {
+      border: 2px solid var(--line);
+      background: var(--bg);
+    }
+
+    .hero,
+    .panel,
+    .footer {
+      padding: 20px;
+    }
+
+    .hero {
+      display: grid;
+      gap: 12px;
+      background:
+        linear-gradient(135deg, #ffffff 0%, #ffffff 48%, #f0f0f0 48%, #f0f0f0 52%, #ffffff 52%, #ffffff 100%);
+    }
+
+    .eyebrow {
+      margin: 0;
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 6vw, 56px);
+      line-height: 0.95;
+      text-transform: uppercase;
+    }
+
+    .hero p,
+    .panel p,
+    .footer p {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .panel {
+      background: var(--panel);
+    }
+
+    .stat {
+      border: 1px solid var(--line);
+      padding: 14px;
+      background: var(--bg);
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .stat-value {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .card {
+      position: relative;
+      min-height: 360px;
+      padding: 28px;
+      display: grid;
+      gap: 20px;
+      align-content: space-between;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed var(--line);
+      pointer-events: none;
+    }
+
+    .card-face {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 16px;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.1;
+    }
+
+    .card-text {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.7;
+      white-space: pre-line;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+      overflow: hidden;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      border-right: 2px solid var(--line);
+      background: var(--bg);
+      color: var(--fg);
+      padding: 16px 14px;
+      font: inherit;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    button:last-child {
+      border-right: 0;
+    }
+
+    button:hover,
+    button:focus-visible {
+      background: var(--fg);
+      color: var(--bg);
+      outline: none;
+    }
+
+    .footer {
+      display: grid;
+      gap: 10px;
+    }
+
+    .progress-bar {
+      height: 12px;
+      border: 2px solid var(--line);
+      background: var(--bg);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: var(--fg);
+      transition: width 0.2s ease;
+    }
+
+    @media (max-width: 720px) {
+      .stats,
+      .controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      button:nth-child(2) {
+        border-right: 0;
+      }
+
+      button:nth-child(-n + 2) {
+        border-bottom: 2px solid var(--line);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">JavaScript Async Study Deck</p>
+      <h1>Black / White<br />Flash Cards</h1>
+      <p>
+        동기와 비동기, callback 개념을 빠르게 반복 학습하는 카드 게임입니다.
+        카드를 뒤집고, 이해한 카드는 넘기고, 헷갈리는 카드는 다시 쌓으세요.
+      </p>
+    </section>
+
+    <section class="panel stats">
+      <div class="stat">
+        <span class="stat-label">Card</span>
+        <strong class="stat-value" id="card-count">1 / 1</strong>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Score</span>
+        <strong class="stat-value" id="score">0</strong>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Retry</span>
+        <strong class="stat-value" id="retry-count">0</strong>
+      </div>
+      <div class="stat">
+        <span class="stat-label">State</span>
+        <strong class="stat-value" id="state-label">Front</strong>
+      </div>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <div class="card-face">
+        <div class="card-meta">
+          <span id="card-tag">Question</span>
+          <span id="card-type">Concept</span>
+        </div>
+        <h2 class="card-title" id="card-title"></h2>
+        <p class="card-text" id="card-text"></p>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button type="button" id="flip-btn">뒤집기</button>
+      <button type="button" id="know-btn">알겠다</button>
+      <button type="button" id="retry-btn">다시 보기</button>
+      <button type="button" id="reset-btn">처음부터</button>
+    </section>
+
+    <section class="footer">
+      <p id="message">카드를 읽고 `뒤집기`로 정답을 확인하세요.</p>
+      <div class="progress-bar" aria-hidden="true">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const deck = [
+      {
+        type: "sync vs async",
+        frontTitle: "동기와 비동기의 가장 큰 차이",
+        frontText: "동기(sync)와 비동기(async)는 각각 어떤 실행 방식을 말할까?",
+        backTitle: "순서대로 vs 기다리지 않고",
+        backText:
+          "동기는 작업을 순서대로 하나씩 실행한다.\n비동기는 오래 걸리는 작업을 기다리지 않고 다음 작업을 먼저 실행한다."
+      },
+      {
+        type: "sync",
+        frontTitle: "동기의 장단점",
+        frontText: "동기 방식의 장점과 단점은 무엇일까?",
+        backTitle: "흐름은 쉽지만 대기 시간이 생긴다",
+        backText:
+          "장점은 실행 흐름을 파악하기 쉽다는 점이다.\n단점은 오래 걸리는 작업이 끼면 그 작업이 끝날 때까지 다음 코드가 멈춘다는 점이다."
+      },
+      {
+        type: "async",
+        frontTitle: "왜 비동기를 사용할까?",
+        frontText: "자바스크립트에서 비동기 처리가 필요한 이유를 설명해 보자.",
+        backTitle: "오래 걸리는 작업 때문에 멈추지 않기 위해",
+        backText:
+          "자바스크립트는 싱글 스레드라 한 번에 하나만 실행한다.\n그래서 오래 걸리는 작업은 Web API에 맡기고, 나머지 코드를 계속 실행하기 위해 비동기를 사용한다."
+      },
+      {
+        type: "example",
+        frontTitle: "이 코드의 실행 결과는?",
+        frontText:
+          "console.log(1);\nsetTimeout(() => {\n  console.log(2);\n}, 3000);\nconsole.log(3);",
+        backTitle: "1 -> 3 -> 2",
+        backText:
+          "setTimeout 안의 함수는 3초 뒤에 실행 예약만 된다.\n그래서 먼저 1, 그다음 3이 출력되고, 마지막에 2가 출력된다."
+      },
+      {
+        type: "callback",
+        frontTitle: "callback이란?",
+        frontText: "자바스크립트에서 callback 함수는 무엇일까?",
+        backTitle: "나중에 실행하려고 전달한 함수",
+        backText:
+          "함수도 값처럼 다룰 수 있기 때문에 다른 함수의 인자로 함수를 전달할 수 있다.\n이렇게 전달되어 나중에 실행되는 함수를 callback이라고 한다."
+      },
+      {
+        type: "async callback",
+        frontTitle: "비동기에서 callback이 필요한 이유",
+        frontText: "왜 비동기 코드에서는 callback으로 결과를 전달할까?",
+        backTitle: "결과가 나중에 준비되기 때문",
+        backText:
+          "비동기 작업의 결과는 즉시 생기지 않는다.\n작업이 완료된 시점에 '이제 결과를 써도 된다'고 알려 주기 위해 callback을 사용한다."
+      },
+      {
+        type: "scope",
+        frontTitle: "왜 console.log(sum)이 실패할까?",
+        frontText:
+          "setTimeout 내부에서 const sum = a + b;를 만든 뒤,\n바깥에서 console.log(sum)을 하면 왜 에러가 날까?",
+        backTitle: "sum은 그 시점에 없고, 범위도 다르다",
+        backText:
+          "sum은 setTimeout 내부에서 3초 뒤에 만들어진다.\nadd 함수가 끝나는 시점에는 아직 존재하지 않고, 바깥 스코프에서도 접근할 수 없다."
+      },
+      {
+        type: "flow",
+        frontTitle: "add2의 실행 흐름 설명하기",
+        frontText: "add2(a, b, callback) 예제의 실행 순서를 말해 보자.",
+        backTitle: "예약 -> 함수 종료 -> 나중에 sum 생성 -> callback 실행",
+        backText:
+          "1. add2 실행\n2. setTimeout 실행 예약\n3. add2 함수 종료\n4. 3초 뒤 sum 생성\n5. callback(sum) 실행\n6. callback 안에서 값 사용"
+      }
+    ];
+
+    let order = shuffle([...deck]);
+    let currentIndex = 0;
+    let isFront = true;
+    let score = 0;
+    let retryCount = 0;
+
+    const cardCount = document.getElementById("card-count");
+    const scoreEl = document.getElementById("score");
+    const retryCountEl = document.getElementById("retry-count");
+    const stateLabel = document.getElementById("state-label");
+    const cardTag = document.getElementById("card-tag");
+    const cardType = document.getElementById("card-type");
+    const cardTitle = document.getElementById("card-title");
+    const cardText = document.getElementById("card-text");
+    const message = document.getElementById("message");
+    const progressFill = document.getElementById("progress-fill");
+
+    document.getElementById("flip-btn").addEventListener("click", () => {
+      isFront = !isFront;
+      render();
+    });
+
+    document.getElementById("know-btn").addEventListener("click", () => {
+      if (currentIndex >= order.length) {
+        return;
+      }
+
+      score += 1;
+      currentIndex += 1;
+      isFront = true;
+      render();
+    });
+
+    document.getElementById("retry-btn").addEventListener("click", () => {
+      if (currentIndex >= order.length) {
+        return;
+      }
+
+      retryCount += 1;
+      order.push(order[currentIndex]);
+      currentIndex += 1;
+      isFront = true;
+      render();
+    });
+
+    document.getElementById("reset-btn").addEventListener("click", resetGame);
+
+    function render() {
+      const finished = currentIndex >= order.length;
+
+      scoreEl.textContent = String(score);
+      retryCountEl.textContent = String(retryCount);
+      stateLabel.textContent = finished ? "Done" : isFront ? "Front" : "Back";
+
+      if (finished) {
+        cardCount.textContent = `${order.length} / ${order.length}`;
+        cardTag.textContent = "Complete";
+        cardType.textContent = "Result";
+        cardTitle.textContent = "학습 라운드 종료";
+        cardText.textContent =
+          `점수 ${score}점, 다시 본 카드 ${retryCount}장.\n처음부터 버튼으로 덱을 다시 섞어 반복할 수 있습니다.`;
+        message.textContent = "헷갈렸던 개념 위주로 한 번 더 반복하면 됩니다.";
+        progressFill.style.width = "100%";
+        return;
+      }
+
+      const card = order[currentIndex];
+      cardCount.textContent = `${currentIndex + 1} / ${order.length}`;
+      cardTag.textContent = isFront ? "Question" : "Answer";
+      cardType.textContent = card.type;
+      cardTitle.textContent = isFront ? card.frontTitle : card.backTitle;
+      cardText.textContent = isFront ? card.frontText : card.backText;
+      message.textContent = isFront
+        ? "먼저 스스로 답을 떠올린 뒤 카드를 뒤집으세요."
+        : "이해했으면 `알겠다`, 헷갈리면 `다시 보기`를 누르세요.";
+      progressFill.style.width = `${(currentIndex / order.length) * 100}%`;
+    }
+
+    function resetGame() {
+      order = shuffle([...deck]);
+      currentIndex = 0;
+      isFront = true;
+      score = 0;
+      retryCount = 0;
+      render();
+    }
+
+    function shuffle(list) {
+      for (let i = list.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [list[i], list[j]] = [list[j], list[i]];
+      }
+      return list;
+    }
+
+    render();
+  </script>
+</body>
+</html>

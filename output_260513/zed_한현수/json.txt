@@ -1,0 +1,1002 @@
+[
+  {
+    "company": "(주)에이아이테크",
+    "quote_amount": 15400000,
+    "last_contact": "2026-04-01",
+    "manager": "김철수",
+    "phone": "010-1234-5678",
+    "email": "chulsoo@aitech.co.kr",
+    "keyword": "웹에이전시 견적",
+    "ip": "192.168.0.12"
+  },
+  {
+    "company": "글로벌로직스",
+    "quote_amount": 8200000,
+    "last_contact": "2026-04-02",
+    "manager": "이영희",
+    "phone": "010-2345-6789",
+    "email": "yh.lee@globallog.com",
+    "keyword": "수출 바우처 수행기관",
+    "ip": "211.45.22.103"
+  },
+  {
+    "company": "미래디자인",
+    "quote_amount": 12000000,
+    "last_contact": "2026-04-03",
+    "manager": "박지민",
+    "phone": "010-3456-7890",
+    "email": "jimin@mirae.io",
+    "keyword": "Next.js 개발 비용",
+    "ip": "112.169.45.8"
+  },
+  {
+    "company": "대명디지털",
+    "quote_amount": 16000000,
+    "last_contact": "2026-05-04",
+    "manager": "장윤서",
+    "phone": "010-3252-7565",
+    "email": "user4@biz.io",
+    "keyword": "번역 서비스",
+    "ip": "68.51.22.126"
+  },
+  {
+    "company": "자람코리아",
+    "quote_amount": 24100000,
+    "last_contact": "2026-05-04",
+    "manager": "최주원",
+    "phone": "010-8227-9980",
+    "email": "user5@biz.io",
+    "keyword": "수출 판로 개척",
+    "ip": "84.158.245.168"
+  },
+  {
+    "company": "대명랩스",
+    "quote_amount": 9400000,
+    "last_contact": "2026-05-07",
+    "manager": "임채원",
+    "phone": "010-1677-7742",
+    "email": "user6@gmail.com",
+    "keyword": "AI 컨설팅",
+    "ip": "150.107.218.14"
+  },
+  {
+    "company": "차오름시스템즈",
+    "quote_amount": 26200000,
+    "last_contact": "2026-05-10",
+    "manager": "박채원",
+    "phone": "010-6936-4161",
+    "email": "user7@company.kr",
+    "keyword": "앱 개발",
+    "ip": "43.226.23.88"
+  },
+  {
+    "company": "새론네트웍스",
+    "quote_amount": 9700000,
+    "last_contact": "2026-05-11",
+    "manager": "임민준",
+    "phone": "010-9403-8692",
+    "email": "user8@biz.io",
+    "keyword": "앱 개발",
+    "ip": "218.166.40.12"
+  },
+  {
+    "company": "차오름솔루션즈",
+    "quote_amount": 44500000,
+    "last_contact": "2026-05-03",
+    "manager": "최서준",
+    "phone": "010-7141-7936",
+    "email": "user9@biz.io",
+    "keyword": "UI/UX 디자인",
+    "ip": "190.208.97.176"
+  },
+  {
+    "company": "새론테크놀로지",
+    "quote_amount": 8800000,
+    "last_contact": "2026-05-10",
+    "manager": "김지호",
+    "phone": "010-1833-5413",
+    "email": "user10@biz.io",
+    "keyword": "수출 판로 개척",
+    "ip": "170.212.253.216"
+  },
+  {
+    "company": "자람디지털",
+    "quote_amount": 38800000,
+    "last_contact": "2026-05-01",
+    "manager": "임지후",
+    "phone": "010-7049-8902",
+    "email": "user11@naver.com",
+    "keyword": "UI/UX 디자인",
+    "ip": "194.132.25.210"
+  },
+  {
+    "company": "자람네트웍스",
+    "quote_amount": 9100000,
+    "last_contact": "2026-05-09",
+    "manager": "조지유",
+    "phone": "010-7645-9576",
+    "email": "user12@daum.net",
+    "keyword": "앱 개발",
+    "ip": "35.18.44.117"
+  },
+  {
+    "company": "다온시스템즈",
+    "quote_amount": 7800000,
+    "last_contact": "2026-05-11",
+    "manager": "김예준",
+    "phone": "010-4617-8084",
+    "email": "user13@daum.net",
+    "keyword": "UI/UX 디자인",
+    "ip": "250.158.208.73"
+  },
+  {
+    "company": "한울소프트",
+    "quote_amount": 25400000,
+    "last_contact": "2026-05-12",
+    "manager": "임준서",
+    "phone": "010-7282-8399",
+    "email": "user14@daum.net",
+    "keyword": "앱 개발",
+    "ip": "157.171.108.25"
+  },
+  {
+    "company": "자람테크놀로지",
+    "quote_amount": 38300000,
+    "last_contact": "2026-05-08",
+    "manager": "이지유",
+    "phone": "010-1282-6599",
+    "email": "user15@kakao.com",
+    "keyword": "홈페이지 제작",
+    "ip": "205.135.210.173"
+  },
+  {
+    "company": "마루코리아",
+    "quote_amount": 45600000,
+    "last_contact": "2026-05-12",
+    "manager": "조서준",
+    "phone": "010-6076-9178",
+    "email": "user16@kakao.com",
+    "keyword": "빅데이터 분석",
+    "ip": "106.172.199.106"
+  },
+  {
+    "company": "아람테크놀로지",
+    "quote_amount": 17500000,
+    "last_contact": "2026-05-13",
+    "manager": "조서준",
+    "phone": "010-7368-8513",
+    "email": "user17@biz.io",
+    "keyword": "빅데이터 분석",
+    "ip": "79.209.246.163"
+  },
+  {
+    "company": "우리네트웍스",
+    "quote_amount": 5500000,
+    "last_contact": "2026-05-09",
+    "manager": "임지호",
+    "phone": "010-2540-9320",
+    "email": "user18@naver.com",
+    "keyword": "보안 진단",
+    "ip": "45.143.141.206"
+  },
+  {
+    "company": "라온소프트",
+    "quote_amount": 20600000,
+    "last_contact": "2026-05-09",
+    "manager": "윤하은",
+    "phone": "010-6213-2422",
+    "email": "user19@daum.net",
+    "keyword": "앱 개발",
+    "ip": "65.59.79.102"
+  },
+  {
+    "company": "태양이노베이션",
+    "quote_amount": 18700000,
+    "last_contact": "2026-05-02",
+    "manager": "최하윤",
+    "phone": "010-4790-4023",
+    "email": "user20@naver.com",
+    "keyword": "마케팅 대행",
+    "ip": "152.220.53.33"
+  },
+  {
+    "company": "차오름디지털",
+    "quote_amount": 40100000,
+    "last_contact": "2026-05-05",
+    "manager": "정지호",
+    "phone": "010-9336-5720",
+    "email": "user21@gmail.com",
+    "keyword": "앱 개발",
+    "ip": "37.146.195.164"
+  },
+  {
+    "company": "가온솔루션즈",
+    "quote_amount": 34500000,
+    "last_contact": "2026-05-05",
+    "manager": "최지우",
+    "phone": "010-3965-5583",
+    "email": "user22@naver.com",
+    "keyword": "번역 서비스",
+    "ip": "96.57.105.29"
+  },
+  {
+    "company": "영진시스템즈",
+    "quote_amount": 27600000,
+    "last_contact": "2026-05-10",
+    "manager": "장지유",
+    "phone": "010-8263-6539",
+    "email": "user23@naver.com",
+    "keyword": "UI/UX 디자인",
+    "ip": "86.43.160.250"
+  },
+  {
+    "company": "아람소프트",
+    "quote_amount": 44800000,
+    "last_contact": "2026-05-03",
+    "manager": "장하은",
+    "phone": "010-6601-9531",
+    "email": "user24@kakao.com",
+    "keyword": "수출 판로 개척",
+    "ip": "47.142.250.149"
+  },
+  {
+    "company": "마루코리아",
+    "quote_amount": 31200000,
+    "last_contact": "2026-05-04",
+    "manager": "김지후",
+    "phone": "010-6364-5624",
+    "email": "user25@biz.io",
+    "keyword": "AI 컨설팅",
+    "ip": "215.19.33.163"
+  },
+  {
+    "company": "마루코리아",
+    "quote_amount": 22800000,
+    "last_contact": "2026-05-09",
+    "manager": "최서연",
+    "phone": "010-8043-3590",
+    "email": "user26@daum.net",
+    "keyword": "UI/UX 디자인",
+    "ip": "131.199.203.101"
+  },
+  {
+    "company": "새론솔루션즈",
+    "quote_amount": 8400000,
+    "last_contact": "2026-05-04",
+    "manager": "장민준",
+    "phone": "010-4816-2804",
+    "email": "user27@naver.com",
+    "keyword": "빅데이터 분석",
+    "ip": "89.71.221.88"
+  },
+  {
+    "company": "자람디지털",
+    "quote_amount": 13700000,
+    "last_contact": "2026-05-08",
+    "manager": "윤민준",
+    "phone": "010-1143-7247",
+    "email": "user28@naver.com",
+    "keyword": "보안 진단",
+    "ip": "50.18.89.177"
+  },
+  {
+    "company": "라온이노베이션",
+    "quote_amount": 30000000,
+    "last_contact": "2026-05-07",
+    "manager": "윤준서",
+    "phone": "010-8164-4906",
+    "email": "user29@kakao.com",
+    "keyword": "홈페이지 제작",
+    "ip": "85.113.191.131"
+  },
+  {
+    "company": "아람테크놀로지",
+    "quote_amount": 27700000,
+    "last_contact": "2026-05-06",
+    "manager": "임시우",
+    "phone": "010-7403-9391",
+    "email": "user30@company.kr",
+    "keyword": "앱 개발",
+    "ip": "241.116.38.213"
+  },
+  {
+    "company": "가온소프트",
+    "quote_amount": 28900000,
+    "last_contact": "2026-05-12",
+    "manager": "조지우",
+    "phone": "010-7359-5927",
+    "email": "user31@company.kr",
+    "keyword": "UI/UX 디자인",
+    "ip": "108.73.242.192"
+  },
+  {
+    "company": "자람테크놀로지",
+    "quote_amount": 27900000,
+    "last_contact": "2026-05-05",
+    "manager": "김주원",
+    "phone": "010-7117-4287",
+    "email": "user32@kakao.com",
+    "keyword": "보안 진단",
+    "ip": "97.101.161.185"
+  },
+  {
+    "company": "다온솔루션즈",
+    "quote_amount": 30800000,
+    "last_contact": "2026-05-09",
+    "manager": "임예준",
+    "phone": "010-5187-5664",
+    "email": "user33@kakao.com",
+    "keyword": "보안 진단",
+    "ip": "152.36.102.153"
+  },
+  {
+    "company": "가온소프트",
+    "quote_amount": 11600000,
+    "last_contact": "2026-05-06",
+    "manager": "정서현",
+    "phone": "010-8816-1794",
+    "email": "user34@biz.io",
+    "keyword": "마케팅 대행",
+    "ip": "164.149.246.208"
+  },
+  {
+    "company": "우리솔루션즈",
+    "quote_amount": 28800000,
+    "last_contact": "2026-05-06",
+    "manager": "윤시우",
+    "phone": "010-1089-5540",
+    "email": "user35@kakao.com",
+    "keyword": "보안 진단",
+    "ip": "60.54.218.169"
+  },
+  {
+    "company": "바름이노베이션",
+    "quote_amount": 26500000,
+    "last_contact": "2026-05-07",
+    "manager": "김서윤",
+    "phone": "010-2753-5788",
+    "email": "user36@kakao.com",
+    "keyword": "클라우드 도입",
+    "ip": "244.244.218.7"
+  },
+  {
+    "company": "라온솔루션즈",
+    "quote_amount": 20100000,
+    "last_contact": "2026-05-13",
+    "manager": "임주원",
+    "phone": "010-5225-2057",
+    "email": "user37@company.kr",
+    "keyword": "AI 컨설팅",
+    "ip": "48.59.6.89"
+  },
+  {
+    "company": "우리네트웍스",
+    "quote_amount": 25900000,
+    "last_contact": "2026-05-04",
+    "manager": "장예준",
+    "phone": "010-8417-1365",
+    "email": "user38@kakao.com",
+    "keyword": "앱 개발",
+    "ip": "150.173.96.68"
+  },
+  {
+    "company": "태양디지털",
+    "quote_amount": 42900000,
+    "last_contact": "2026-05-12",
+    "manager": "윤지유",
+    "phone": "010-8091-8662",
+    "email": "user39@daum.net",
+    "keyword": "보안 진단",
+    "ip": "249.46.61.25"
+  },
+  {
+    "company": "바름솔루션즈",
+    "quote_amount": 47200000,
+    "last_contact": "2026-05-01",
+    "manager": "윤하준",
+    "phone": "010-7638-4385",
+    "email": "user40@company.kr",
+    "keyword": "클라우드 도입",
+    "ip": "246.145.168.245"
+  },
+  {
+    "company": "영진랩스",
+    "quote_amount": 33300000,
+    "last_contact": "2026-05-08",
+    "manager": "장민서",
+    "phone": "010-3103-9733",
+    "email": "user41@biz.io",
+    "keyword": "마케팅 대행",
+    "ip": "85.237.226.247"
+  },
+  {
+    "company": "다온소프트",
+    "quote_amount": 29500000,
+    "last_contact": "2026-05-06",
+    "manager": "김하윤",
+    "phone": "010-8587-8520",
+    "email": "user42@kakao.com",
+    "keyword": "클라우드 도입",
+    "ip": "43.208.173.24"
+  },
+  {
+    "company": "가온랩스",
+    "quote_amount": 43700000,
+    "last_contact": "2026-05-13",
+    "manager": "최준서",
+    "phone": "010-5451-8896",
+    "email": "user43@daum.net",
+    "keyword": "수출 판로 개척",
+    "ip": "240.58.28.141"
+  },
+  {
+    "company": "바름랩스",
+    "quote_amount": 37400000,
+    "last_contact": "2026-05-11",
+    "manager": "이하윤",
+    "phone": "010-8468-6794",
+    "email": "user44@daum.net",
+    "keyword": "UI/UX 디자인",
+    "ip": "198.174.58.249"
+  },
+  {
+    "company": "다온솔루션즈",
+    "quote_amount": 26500000,
+    "last_contact": "2026-05-10",
+    "manager": "김도윤",
+    "phone": "010-5591-4603",
+    "email": "user45@company.kr",
+    "keyword": "빅데이터 분석",
+    "ip": "191.40.248.69"
+  },
+  {
+    "company": "차오름디지털",
+    "quote_amount": 28800000,
+    "last_contact": "2026-05-04",
+    "manager": "김서연",
+    "phone": "010-6348-3743",
+    "email": "user46@kakao.com",
+    "keyword": "앱 개발",
+    "ip": "139.27.246.66"
+  },
+  {
+    "company": "태양테크놀로지",
+    "quote_amount": 23700000,
+    "last_contact": "2026-05-08",
+    "manager": "조준서",
+    "phone": "010-9003-7078",
+    "email": "user47@company.kr",
+    "keyword": "홈페이지 제작",
+    "ip": "231.149.110.170"
+  },
+  {
+    "company": "우리파트너스",
+    "quote_amount": 7100000,
+    "last_contact": "2026-05-05",
+    "manager": "이준서",
+    "phone": "010-7126-4345",
+    "email": "user48@gmail.com",
+    "keyword": "보안 진단",
+    "ip": "145.195.66.45"
+  },
+  {
+    "company": "대명시스템즈",
+    "quote_amount": 18900000,
+    "last_contact": "2026-05-06",
+    "manager": "강하윤",
+    "phone": "010-2113-5544",
+    "email": "user49@daum.net",
+    "keyword": "UI/UX 디자인",
+    "ip": "151.10.146.53"
+  },
+  {
+    "company": "대명파트너스",
+    "quote_amount": 27700000,
+    "last_contact": "2026-05-06",
+    "manager": "김서준",
+    "phone": "010-1770-4421",
+    "email": "user50@kakao.com",
+    "keyword": "마케팅 대행",
+    "ip": "150.226.144.243"
+  },
+  {
+    "company": "우리소프트",
+    "quote_amount": 45700000,
+    "last_contact": "2026-05-12",
+    "manager": "장시우",
+    "phone": "010-6701-9756",
+    "email": "user51@gmail.com",
+    "keyword": "수출 판로 개척",
+    "ip": "215.36.35.209"
+  },
+  {
+    "company": "영진시스템즈",
+    "quote_amount": 36300000,
+    "last_contact": "2026-05-07",
+    "manager": "윤서연",
+    "phone": "010-1342-9035",
+    "email": "user52@company.kr",
+    "keyword": "보안 진단",
+    "ip": "50.118.210.232"
+  },
+  {
+    "company": "새론이노베이션",
+    "quote_amount": 36200000,
+    "last_contact": "2026-05-02",
+    "manager": "이하준",
+    "phone": "010-8682-5220",
+    "email": "user53@biz.io",
+    "keyword": "보안 진단",
+    "ip": "54.248.105.30"
+  },
+  {
+    "company": "다온랩스",
+    "quote_amount": 13800000,
+    "last_contact": "2026-05-08",
+    "manager": "조도윤",
+    "phone": "010-5263-9551",
+    "email": "user54@biz.io",
+    "keyword": "수출 판로 개척",
+    "ip": "165.34.186.23"
+  },
+  {
+    "company": "바름디지털",
+    "quote_amount": 33200000,
+    "last_contact": "2026-05-01",
+    "manager": "박민서",
+    "phone": "010-7221-1660",
+    "email": "user55@naver.com",
+    "keyword": "마케팅 대행",
+    "ip": "181.249.30.84"
+  },
+  {
+    "company": "새론랩스",
+    "quote_amount": 29800000,
+    "last_contact": "2026-05-11",
+    "manager": "최하준",
+    "phone": "010-1218-2561",
+    "email": "user56@daum.net",
+    "keyword": "AI 컨설팅",
+    "ip": "131.92.37.156"
+  },
+  {
+    "company": "다온파트너스",
+    "quote_amount": 26400000,
+    "last_contact": "2026-05-07",
+    "manager": "강도윤",
+    "phone": "010-2277-8452",
+    "email": "user57@kakao.com",
+    "keyword": "앱 개발",
+    "ip": "9.7.212.229"
+  },
+  {
+    "company": "새론네트웍스",
+    "quote_amount": 48600000,
+    "last_contact": "2026-05-02",
+    "manager": "이시우",
+    "phone": "010-5600-8311",
+    "email": "user58@biz.io",
+    "keyword": "클라우드 도입",
+    "ip": "213.145.114.100"
+  },
+  {
+    "company": "라온시스템즈",
+    "quote_amount": 13700000,
+    "last_contact": "2026-05-03",
+    "manager": "최민준",
+    "phone": "010-7904-3928",
+    "email": "user59@daum.net",
+    "keyword": "번역 서비스",
+    "ip": "75.178.86.140"
+  },
+  {
+    "company": "한울네트웍스",
+    "quote_amount": 24300000,
+    "last_contact": "2026-05-12",
+    "manager": "윤하윤",
+    "phone": "010-7245-7130",
+    "email": "user60@naver.com",
+    "keyword": "빅데이터 분석",
+    "ip": "227.101.197.94"
+  },
+  {
+    "company": "자람랩스",
+    "quote_amount": 22500000,
+    "last_contact": "2026-05-11",
+    "manager": "윤서준",
+    "phone": "010-9971-5028",
+    "email": "user61@naver.com",
+    "keyword": "빅데이터 분석",
+    "ip": "4.93.185.112"
+  },
+  {
+    "company": "가온소프트",
+    "quote_amount": 24200000,
+    "last_contact": "2026-05-03",
+    "manager": "최시우",
+    "phone": "010-2806-8785",
+    "email": "user62@daum.net",
+    "keyword": "클라우드 도입",
+    "ip": "93.226.144.99"
+  },
+  {
+    "company": "영진네트웍스",
+    "quote_amount": 44500000,
+    "last_contact": "2026-05-04",
+    "manager": "강민준",
+    "phone": "010-2506-2023",
+    "email": "user63@biz.io",
+    "keyword": "빅데이터 분석",
+    "ip": "253.62.206.241"
+  },
+  {
+    "company": "차오름시스템즈",
+    "quote_amount": 49700000,
+    "last_contact": "2026-05-10",
+    "manager": "조지우",
+    "phone": "010-3228-8671",
+    "email": "user64@gmail.com",
+    "keyword": "클라우드 도입",
+    "ip": "140.5.67.208"
+  },
+  {
+    "company": "다온테크놀로지",
+    "quote_amount": 36300000,
+    "last_contact": "2026-05-12",
+    "manager": "강서연",
+    "phone": "010-5231-2342",
+    "email": "user65@biz.io",
+    "keyword": "AI 컨설팅",
+    "ip": "200.174.93.108"
+  },
+  {
+    "company": "바름솔루션즈",
+    "quote_amount": 33500000,
+    "last_contact": "2026-05-11",
+    "manager": "강지우",
+    "phone": "010-1973-6188",
+    "email": "user66@daum.net",
+    "keyword": "수출 판로 개척",
+    "ip": "56.129.47.237"
+  },
+  {
+    "company": "우리네트웍스",
+    "quote_amount": 7400000,
+    "last_contact": "2026-05-10",
+    "manager": "강준서",
+    "phone": "010-3090-1431",
+    "email": "user67@biz.io",
+    "keyword": "홈페이지 제작",
+    "ip": "29.251.69.81"
+  },
+  {
+    "company": "가온파트너스",
+    "quote_amount": 10600000,
+    "last_contact": "2026-05-07",
+    "manager": "이하윤",
+    "phone": "010-1504-7437",
+    "email": "user68@gmail.com",
+    "keyword": "앱 개발",
+    "ip": "72.188.114.148"
+  },
+  {
+    "company": "아람랩스",
+    "quote_amount": 40400000,
+    "last_contact": "2026-05-08",
+    "manager": "이하준",
+    "phone": "010-8119-6190",
+    "email": "user69@naver.com",
+    "keyword": "클라우드 도입",
+    "ip": "55.204.205.74"
+  },
+  {
+    "company": "우리소프트",
+    "quote_amount": 36200000,
+    "last_contact": "2026-05-05",
+    "manager": "조채원",
+    "phone": "010-2880-2423",
+    "email": "user70@gmail.com",
+    "keyword": "마케팅 대행",
+    "ip": "165.102.34.250"
+  },
+  {
+    "company": "마루테크놀로지",
+    "quote_amount": 28900000,
+    "last_contact": "2026-05-07",
+    "manager": "윤하은",
+    "phone": "010-8831-5776",
+    "email": "user71@gmail.com",
+    "keyword": "마케팅 대행",
+    "ip": "211.107.17.120"
+  },
+  {
+    "company": "다온랩스",
+    "quote_amount": 29600000,
+    "last_contact": "2026-05-07",
+    "manager": "조예준",
+    "phone": "010-5781-6460",
+    "email": "user72@company.kr",
+    "keyword": "AI 컨설팅",
+    "ip": "230.149.108.77"
+  },
+  {
+    "company": "태양시스템즈",
+    "quote_amount": 42400000,
+    "last_contact": "2026-05-01",
+    "manager": "강서윤",
+    "phone": "010-1423-5976",
+    "email": "user73@naver.com",
+    "keyword": "번역 서비스",
+    "ip": "20.216.150.220"
+  },
+  {
+    "company": "차오름소프트",
+    "quote_amount": 34200000,
+    "last_contact": "2026-05-03",
+    "manager": "윤지호",
+    "phone": "010-4437-9771",
+    "email": "user74@company.kr",
+    "keyword": "빅데이터 분석",
+    "ip": "42.47.40.116"
+  },
+  {
+    "company": "차오름네트웍스",
+    "quote_amount": 21100000,
+    "last_contact": "2026-05-02",
+    "manager": "임하윤",
+    "phone": "010-7665-4415",
+    "email": "user75@biz.io",
+    "keyword": "번역 서비스",
+    "ip": "79.192.45.240"
+  },
+  {
+    "company": "다온소프트",
+    "quote_amount": 47200000,
+    "last_contact": "2026-05-02",
+    "manager": "임서준",
+    "phone": "010-6013-8917",
+    "email": "user76@daum.net",
+    "keyword": "UI/UX 디자인",
+    "ip": "150.45.188.59"
+  },
+  {
+    "company": "자람소프트",
+    "quote_amount": 33500000,
+    "last_contact": "2026-05-02",
+    "manager": "김서현",
+    "phone": "010-3194-8262",
+    "email": "user77@kakao.com",
+    "keyword": "UI/UX 디자인",
+    "ip": "30.26.39.94"
+  },
+  {
+    "company": "라온솔루션즈",
+    "quote_amount": 7000000,
+    "last_contact": "2026-05-09",
+    "manager": "김예준",
+    "phone": "010-6144-7092",
+    "email": "user78@gmail.com",
+    "keyword": "수출 판로 개척",
+    "ip": "146.201.81.126"
+  },
+  {
+    "company": "가온소프트",
+    "quote_amount": 37200000,
+    "last_contact": "2026-05-10",
+    "manager": "장서준",
+    "phone": "010-7729-9211",
+    "email": "user79@company.kr",
+    "keyword": "홈페이지 제작",
+    "ip": "150.239.160.74"
+  },
+  {
+    "company": "새론디지털",
+    "quote_amount": 40500000,
+    "last_contact": "2026-05-06",
+    "manager": "강예준",
+    "phone": "010-7775-4443",
+    "email": "user80@naver.com",
+    "keyword": "빅데이터 분석",
+    "ip": "36.100.162.187"
+  },
+  {
+    "company": "대명파트너스",
+    "quote_amount": 31000000,
+    "last_contact": "2026-05-07",
+    "manager": "장하은",
+    "phone": "010-9652-3547",
+    "email": "user81@daum.net",
+    "keyword": "AI 컨설팅",
+    "ip": "142.222.237.221"
+  },
+  {
+    "company": "라온테크놀로지",
+    "quote_amount": 16600000,
+    "last_contact": "2026-05-09",
+    "manager": "박민준",
+    "phone": "010-1544-1881",
+    "email": "user82@kakao.com",
+    "keyword": "홈페이지 제작",
+    "ip": "76.194.139.24"
+  },
+  {
+    "company": "새론네트웍스",
+    "quote_amount": 9100000,
+    "last_contact": "2026-05-12",
+    "manager": "장주원",
+    "phone": "010-3324-4627",
+    "email": "user83@gmail.com",
+    "keyword": "UI/UX 디자인",
+    "ip": "221.186.14.236"
+  },
+  {
+    "company": "자람소프트",
+    "quote_amount": 44400000,
+    "last_contact": "2026-05-04",
+    "manager": "이하윤",
+    "phone": "010-4039-8815",
+    "email": "user84@gmail.com",
+    "keyword": "보안 진단",
+    "ip": "117.239.32.97"
+  },
+  {
+    "company": "한울랩스",
+    "quote_amount": 16200000,
+    "last_contact": "2026-05-05",
+    "manager": "최하윤",
+    "phone": "010-2557-4830",
+    "email": "user85@biz.io",
+    "keyword": "AI 컨설팅",
+    "ip": "221.20.61.130"
+  },
+  {
+    "company": "태양소프트",
+    "quote_amount": 44400000,
+    "last_contact": "2026-05-04",
+    "manager": "장하윤",
+    "phone": "010-1519-7469",
+    "email": "user86@kakao.com",
+    "keyword": "수출 판로 개척",
+    "ip": "13.206.204.133"
+  },
+  {
+    "company": "라온랩스",
+    "quote_amount": 15800000,
+    "last_contact": "2026-05-09",
+    "manager": "이서현",
+    "phone": "010-2398-3739",
+    "email": "user87@daum.net",
+    "keyword": "홈페이지 제작",
+    "ip": "170.203.37.82"
+  },
+  {
+    "company": "가온코리아",
+    "quote_amount": 19700000,
+    "last_contact": "2026-05-02",
+    "manager": "임예준",
+    "phone": "010-7185-2946",
+    "email": "user88@naver.com",
+    "keyword": "AI 컨설팅",
+    "ip": "53.17.197.194"
+  },
+  {
+    "company": "자람디지털",
+    "quote_amount": 14700000,
+    "last_contact": "2026-05-06",
+    "manager": "윤하은",
+    "phone": "010-8172-9554",
+    "email": "user89@company.kr",
+    "keyword": "수출 판로 개척",
+    "ip": "134.126.233.17"
+  },
+  {
+    "company": "가온테크놀로지",
+    "quote_amount": 31300000,
+    "last_contact": "2026-05-04",
+    "manager": "장하윤",
+    "phone": "010-6059-2211",
+    "email": "user90@daum.net",
+    "keyword": "보안 진단",
+    "ip": "196.161.148.235"
+  },
+  {
+    "company": "태양시스템즈",
+    "quote_amount": 20800000,
+    "last_contact": "2026-05-10",
+    "manager": "정예준",
+    "phone": "010-4040-4001",
+    "email": "user91@company.kr",
+    "keyword": "앱 개발",
+    "ip": "246.43.87.213"
+  },
+  {
+    "company": "가온코리아",
+    "quote_amount": 18000000,
+    "last_contact": "2026-05-05",
+    "manager": "임윤서",
+    "phone": "010-4673-2281",
+    "email": "user92@kakao.com",
+    "keyword": "수출 판로 개척",
+    "ip": "213.162.122.117"
+  },
+  {
+    "company": "한울랩스",
+    "quote_amount": 31300000,
+    "last_contact": "2026-05-08",
+    "manager": "박시우",
+    "phone": "010-2042-9474",
+    "email": "user93@biz.io",
+    "keyword": "AI 컨설팅",
+    "ip": "110.138.207.8"
+  },
+  {
+    "company": "라온랩스",
+    "quote_amount": 30800000,
+    "last_contact": "2026-05-04",
+    "manager": "이하윤",
+    "phone": "010-4180-3578",
+    "email": "user94@biz.io",
+    "keyword": "클라우드 도입",
+    "ip": "246.104.192.120"
+  },
+  {
+    "company": "라온이노베이션",
+    "quote_amount": 33000000,
+    "last_contact": "2026-05-11",
+    "manager": "최준서",
+    "phone": "010-4164-6767",
+    "email": "user95@biz.io",
+    "keyword": "홈페이지 제작",
+    "ip": "140.210.84.99"
+  },
+  {
+    "company": "우리솔루션즈",
+    "quote_amount": 15900000,
+    "last_contact": "2026-05-03",
+    "manager": "장준서",
+    "phone": "010-7227-4604",
+    "email": "user96@gmail.com",
+    "keyword": "앱 개발",
+    "ip": "142.173.49.204"
+  },
+  {
+    "company": "대명시스템즈",
+    "quote_amount": 29700000,
+    "last_contact": "2026-05-08",
+    "manager": "김하은",
+    "phone": "010-2182-7061",
+    "email": "user97@daum.net",
+    "keyword": "수출 판로 개척",
+    "ip": "187.23.171.177"
+  },
+  {
+    "company": "대명파트너스",
+    "quote_amount": 47700000,
+    "last_contact": "2026-05-07",
+    "manager": "장서윤",
+    "phone": "010-1602-6185",
+    "email": "user98@daum.net",
+    "keyword": "번역 서비스",
+    "ip": "7.238.117.80"
+  },
+  {
+    "company": "다온솔루션즈",
+    "quote_amount": 25400000,
+    "last_contact": "2026-05-13",
+    "manager": "조서현",
+    "phone": "010-2938-9848",
+    "email": "user99@daum.net",
+    "keyword": "번역 서비스",
+    "ip": "33.87.105.74"
+  },
+  {
+    "company": "새론네트웍스",
+    "quote_amount": 18000000,
+    "last_contact": "2026-05-01",
+    "manager": "김지호",
+    "phone": "010-9905-6134",
+    "email": "user100@kakao.com",
+    "keyword": "빅데이터 분석",
+    "ip": "245.81.86.163"
+  }
+]
